@@ -1,0 +1,16 @@
+{
+  "RankDataSubscribe": {
+    "name": "榜单数据源订阅",
+    "description": "按可视化规则监控多个榜单 JSON 数据源，预览并自动添加 MoviePilot 订阅。",
+    "labels": "订阅,榜单,豆瓣,JSON",
+    "version": "0.2.0",
+    "icon": "Moviepilot_A.png",
+    "author": "Hollowwill",
+    "level": 1,
+    "system_version": ">=2.12.0",
+    "history": {
+      "v0.2.0": "升级为 Vue 可视化配置页，支持多个 JSON 数据源、自动发现分类、规则预览、关键词过滤、运行统计和海报历史页。",
+      "v0.1.0": "首版支持平台剧场豆瓣热榜大陆剧集按最近更新自动订阅，并预留多数据源规则扩展。"
+    }
+  }
+}
